@@ -1,0 +1,51 @@
+
+# Environnement virtuel
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Base de données
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# Tests et couverture
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# FastAPI / Uvicorn
+uvicorn.log
+
+# Migrations temporaires
+*.bak
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
